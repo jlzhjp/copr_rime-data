@@ -1,0 +1,25 @@
+# preset-packages.conf
+bopomofo
+cangjie
+essay
+luna-pinyin
+prelude
+quick
+stroke
+terra-pinyin
+
+# extra-packages.conf
+array
+cantonese
+combo-pinyin
+double-pinyin
+emoji
+ipa
+jyutping
+middle-chinese
+pinyin-simp
+scj
+soutzoe
+stenotype
+wubi
+wugniu
